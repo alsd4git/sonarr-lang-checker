@@ -17,6 +17,7 @@ La demo usa serie, episodi e tracce audio di esempio con il codice reale di anal
 
 - Python 3.10 o successivo
 - [uv](https://docs.astral.sh/uv/)
+- Git per installare dall'URL sorgente di GitHub
 - URL e API key di Sonarr v4
 
 ## Installazione
@@ -36,8 +37,9 @@ uvx --from git+https://github.com/alsd4git/sonarr-lang-checker.git sonarr-lang-c
 
 Non sono ancora state pubblicate release del pacchetto. Quando saranno disponibili,
 aggiungi il tag alla URL Git, per esempio `@v0.1.0`, per scegliere quella versione.
-Il workflow di release produce wheel e distribuzione sorgente. Prima di creare un tag,
-registra la versione corrispondente in [CHANGELOG.md](CHANGELOG.md).
+Il workflow di release produce wheel e distribuzione sorgente. I manutentori seguono
+la [procedura di release](RELEASING.md) per verificare entrambi gli artefatti e
+finalizzare le note preparate in [CHANGELOG.md](CHANGELOG.md) prima del tag.
 
 ## Configurazione
 

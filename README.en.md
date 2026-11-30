@@ -17,6 +17,7 @@ Sonarr v4 is required. Earlier versions are not supported.
 
 - Python 3.10 or newer
 - [uv](https://docs.astral.sh/uv/)
+- Git for installation from the GitHub source URL
 - A Sonarr v4 URL and API key
 
 ## Installation
@@ -36,8 +37,9 @@ uvx --from git+https://github.com/alsd4git/sonarr-lang-checker.git sonarr-lang-c
 
 No packaged release has been published yet. Once a release exists, append its tag
 to the Git URL, for example `@v0.1.0`, to select that version. The release workflow
-builds wheel and source distributions. Record the version in [CHANGELOG.md](CHANGELOG.md)
-before pushing a matching tag.
+builds wheel and source distributions. Maintainers follow the
+[release procedure](RELEASING.md) to validate both artifacts and finalize
+the prepared notes in [CHANGELOG.md](CHANGELOG.md) before tagging.
 
 ## Configuration
 
