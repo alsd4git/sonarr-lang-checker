@@ -1,9 +1,7 @@
 # Release procedure
 
-Version `0.1.0` is prepared but has not been tagged or published. The current
-installation path is the GitHub default branch. This procedure produces a
-GitHub Release with a wheel and source distribution; PyPI publication is a
-separate decision tracked in [issue #10](https://github.com/alsd4git/sonarr-lang-checker/issues/10).
+The tag workflow produces a GitHub Release with a wheel and source distribution.
+The optional PyPI step publishes the same validated files.
 
 ## Validate the candidate
 
@@ -62,3 +60,20 @@ checks alone do not establish macOS or Windows acceptance.
 If publication is interrupted, inspect the existing tag, workflow run and
 Release before retrying. Do not move an existing published tag or silently
 replace artifacts under the same version.
+## PyPI publication
+
+After the GitHub Release workflow succeeds, publish the verified wheel and source
+distribution with the manual workflow on `main`:
+
+```sh
+gh workflow run publish-pypi.yml --ref main -f release-tag=vX.Y.Z
+```
+
+For the first upload, configure a pending GitHub Actions Trusted Publisher for
+`sonarr-lang-checker` on PyPI: owner `alsd4git`, repository `sonarr-lang-checker`,
+workflow `publish-pypi.yml`, environment `pypi`. Restrict this environment to
+the `main` branch. No shared API token is needed.
+
+The workflow requires the exact tag on `main` and compares the public files
+with the retained artifacts from the successful release workflow. Run it before
+those artifacts expire, then verify the uploaded version with a clean install.
