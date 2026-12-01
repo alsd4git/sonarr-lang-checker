@@ -1,13 +1,13 @@
 # sonarr-lang-checker
 
-English · [Italiano](README.it.md)
+English · [Italiano](https://github.com/alsd4git/sonarr-lang-checker/blob/main/README.it.md)
 
 [![CI](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/tests.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://raw.githubusercontent.com/alsd4git/sonarr-lang-checker/main/LICENSE)
 
 Find inconsistent audio-language coverage in a Sonarr v4 library. The CLI reports mixed-language seasons, compares seasons within a series, and checks whether episodes contain a requested set of languages.
 
-![Terminal output from the CLI using a synthetic library; no Sonarr server was contacted.](docs/demo-output.svg)
+![Terminal output from the CLI using a synthetic library; no Sonarr server was contacted.](https://raw.githubusercontent.com/alsd4git/sonarr-lang-checker/main/docs/demo-output.svg)
 
 The demo uses synthetic series, episode, and audio-track fixtures with the real analysis and CLI output code. It does not contact Sonarr. Regenerate the image with `uv run python scripts/demo.py`.
 
@@ -21,6 +21,8 @@ Sonarr v4 is required. Earlier versions are not supported.
 - A Sonarr v4 URL and API key
 
 ## Installation
+
+For versions listed on [PyPI](https://pypi.org/project/sonarr-lang-checker/), use `uv tool install sonarr-lang-checker` or `uvx --from sonarr-lang-checker sonarr-lang-checker --help`.
 
 Install directly from the default branch on GitHub:
 
@@ -123,4 +125,4 @@ on Linux with Python 3.15.
 
 ## License
 
-Released under the [MIT License](LICENSE).
+Released under the [MIT License](https://github.com/alsd4git/sonarr-lang-checker/blob/main/LICENSE).

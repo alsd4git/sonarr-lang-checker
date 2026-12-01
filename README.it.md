@@ -22,6 +22,8 @@ La demo usa serie, episodi e tracce audio di esempio con il codice reale di anal
 
 ## Installazione
 
+Per le versioni disponibili su [PyPI](https://pypi.org/project/sonarr-lang-checker/), usa `uv tool install sonarr-lang-checker` oppure `uvx --from sonarr-lang-checker sonarr-lang-checker --help`.
+
 Installa dal branch predefinito su GitHub:
 
 ```bash
