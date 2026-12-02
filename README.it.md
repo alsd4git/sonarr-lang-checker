@@ -22,26 +22,26 @@ La demo usa serie, episodi e tracce audio di esempio con il codice reale di anal
 
 ## Installazione
 
-Per le versioni disponibili su [PyPI](https://pypi.org/project/sonarr-lang-checker/), usa `uv tool install sonarr-lang-checker` oppure `uvx --from sonarr-lang-checker sonarr-lang-checker --help`.
-
-Installa dal branch predefinito su GitHub:
+Installa [`sonarr-lang-checker` da PyPI](https://pypi.org/project/sonarr-lang-checker/):
 
 ```bash
-uv tool install git+https://github.com/alsd4git/sonarr-lang-checker.git
+uv tool install sonarr-lang-checker
 sonarr-lang-checker --help
 ```
 
 Per una singola esecuzione:
 
 ```bash
-uvx --from git+https://github.com/alsd4git/sonarr-lang-checker.git sonarr-lang-checker --help
+uvx sonarr-lang-checker --help
 ```
 
-Non sono ancora state pubblicate release del pacchetto. Quando saranno disponibili,
-aggiungi il tag alla URL Git, per esempio `@v0.1.0`, per scegliere quella versione.
-Il workflow di release produce wheel e distribuzione sorgente. I manutentori seguono
-la [procedura di release](RELEASING.md) per verificare entrambi gli artefatti e
-finalizzare le note preparate in [CHANGELOG.md](CHANGELOG.md) prima del tag.
+Per installare da GitHub, scegli un [tag di release](https://github.com/alsd4git/sonarr-lang-checker/releases):
+
+```sh
+uv tool install "git+https://github.com/alsd4git/sonarr-lang-checker.git@v0.1.0"
+```
+
+Vedi il [changelog](CHANGELOG.md) e la [procedura di release](RELEASING.md).
 
 ## Configurazione
 

@@ -22,26 +22,26 @@ Sonarr v4 is required. Earlier versions are not supported.
 
 ## Installation
 
-For versions listed on [PyPI](https://pypi.org/project/sonarr-lang-checker/), use `uv tool install sonarr-lang-checker` or `uvx --from sonarr-lang-checker sonarr-lang-checker --help`.
-
-Install directly from the default branch on GitHub:
+Install [`sonarr-lang-checker` from PyPI](https://pypi.org/project/sonarr-lang-checker/):
 
 ```bash
-uv tool install git+https://github.com/alsd4git/sonarr-lang-checker.git
+uv tool install sonarr-lang-checker
 sonarr-lang-checker --help
 ```
 
 For a one-off run without keeping the tool installed:
 
 ```bash
-uvx --from git+https://github.com/alsd4git/sonarr-lang-checker.git sonarr-lang-checker --help
+uvx sonarr-lang-checker --help
 ```
 
-No packaged release has been published yet. Once a release exists, append its tag
-to the Git URL, for example `@v0.1.0`, to select that version. The release workflow
-builds wheel and source distributions. Maintainers follow the
-[release procedure](RELEASING.md) to validate both artifacts and finalize
-the prepared notes in [CHANGELOG.md](CHANGELOG.md) before tagging.
+For a GitHub installation, pin the source to a [release tag](https://github.com/alsd4git/sonarr-lang-checker/releases):
+
+```sh
+uv tool install "git+https://github.com/alsd4git/sonarr-lang-checker.git@v0.1.0"
+```
+
+See the [changelog](CHANGELOG.md) and [release procedure](RELEASING.md).
 
 ## Configuration
 
