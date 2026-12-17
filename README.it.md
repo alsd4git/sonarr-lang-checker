@@ -17,7 +17,6 @@ La demo usa serie, episodi e tracce audio di esempio con il codice reale di anal
 
 - Python 3.10 o successivo
 - [uv](https://docs.astral.sh/uv/)
-- Git per installare dall'URL sorgente di GitHub
 - URL e API key di Sonarr v4
 
 ## Installazione
@@ -35,13 +34,17 @@ Per una singola esecuzione:
 uvx sonarr-lang-checker --help
 ```
 
-Per installare da GitHub, scegli un [tag di release](https://github.com/alsd4git/sonarr-lang-checker/releases):
+### Alternativa da GitHub
+
+Per installare dai sorgenti serve Git. Scegli un
+[tag di release](https://github.com/alsd4git/sonarr-lang-checker/releases):
 
 ```sh
 uv tool install "git+https://github.com/alsd4git/sonarr-lang-checker.git@v0.1.0"
 ```
 
-Vedi il [changelog](CHANGELOG.md) e la [procedura di release](RELEASING.md).
+Vedi il [changelog](https://github.com/alsd4git/sonarr-lang-checker/blob/main/CHANGELOG.md)
+e la [procedura di release](https://github.com/alsd4git/sonarr-lang-checker/blob/main/RELEASING.md).
 
 ## Configurazione
 

@@ -17,7 +17,6 @@ Sonarr v4 is required. Earlier versions are not supported.
 
 - Python 3.10 or newer
 - [uv](https://docs.astral.sh/uv/)
-- Git for installation from the GitHub source URL
 - A Sonarr v4 URL and API key
 
 ## Installation
@@ -35,13 +34,17 @@ For a one-off run without keeping the tool installed:
 uvx sonarr-lang-checker --help
 ```
 
-For a GitHub installation, pin the source to a [release tag](https://github.com/alsd4git/sonarr-lang-checker/releases):
+### GitHub alternative
+
+If you prefer to install from source, you need Git. Pin the source to a
+[release tag](https://github.com/alsd4git/sonarr-lang-checker/releases):
 
 ```sh
 uv tool install "git+https://github.com/alsd4git/sonarr-lang-checker.git@v0.1.0"
 ```
 
-See the [changelog](CHANGELOG.md) and [release procedure](RELEASING.md).
+See the [changelog](https://github.com/alsd4git/sonarr-lang-checker/blob/main/CHANGELOG.md)
+and [release procedure](https://github.com/alsd4git/sonarr-lang-checker/blob/main/RELEASING.md).
 
 ## Configuration
 
