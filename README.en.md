@@ -3,6 +3,7 @@
 English · [Italiano](https://github.com/alsd4git/sonarr-lang-checker/blob/main/README.it.md)
 
 [![CI](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/tests.yml/badge.svg)](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/tests.yml)
+[![macOS](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/macos.yml/badge.svg)](https://github.com/alsd4git/sonarr-lang-checker/actions/workflows/macos.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://raw.githubusercontent.com/alsd4git/sonarr-lang-checker/main/LICENSE)
 
 Find inconsistent audio-language coverage in a Sonarr v4 library. The CLI reports mixed-language seasons, compares seasons within a series, and checks whether episodes contain a requested set of languages.
